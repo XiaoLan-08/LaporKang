@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAPOR KANG</title>
+  <link rel="stylesheet" href="laporans.css">
+</head>
+<body>
+<div class="card">
+  <div class="container">
+    <h1>LAPOR <span>KANG</span></h1>
+    <p class="subtitle">Layanan Aspirasi dan Pengaduan Masyarakat</p>
+
+    <form id="formLapor">
+      <label>Nama Pelapor</label>
+      <input type="text" id="nama" placeholder="Masukkan nama" required>
+
+      <label>Judul Laporan</label>
+      <input type="text" id="judul" placeholder="Judul pengaduan" required>
+
+      <label>Isi Laporan</label>
+      <textarea id="isi" placeholder="Tulis laporan Anda..." maxlength="300" required></textarea>
+      <small id="counter">0 / 300</small>
+
+      <!-- TOMBOL 1 -->
+      <button type="submit" class="btn-kirim">Kirim Laporan</button>
+    </form>
+
+    <!-- TOMBOL 2 -->
+    <a href="riwayat.html" class="btn-secondary">📑 Riwayat Laporan</a>
+
+    <!-- TOMBOL 3 -->
+    <a href="index.html" class="btn-secondary">← Kembali ke Halaman Utama</a>
+  </div>
+
+  <!-- POP UP -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup-box">
+      <h2>✅ Laporan Berhasil Dikirim</h2>
+
+      <p><b>Nama:</b> <span id="pNama"></span></p>
+      <p><b>Judul:</b> <span id="pJudul"></span></p>
+      <p><b>Isi:</b> <span id="pIsi"></span></p>
+      <p><b>Dikirim:</b> <span id="pWaktu"></span></p>
+
+      <button onclick="tutupPopup()">Tutup</button>
+    </div>
+  </div>
+
+  <script src="laporans.js"></script>
+</div>
+</body>
+</html>
